@@ -1,0 +1,13 @@
+{
+  "name": "vv-tools",
+  "owner": {
+    "name": "Vlad Dumitrescu"
+  },
+  "plugins": [
+    {
+      "name": "vv",
+      "source": "./plugins/vv",
+      "description": "Dev workflow skills: analyze, architect, develop, review."
+    }
+  ]
+}
